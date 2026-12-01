@@ -1,0 +1,1 @@
+Ktor Monitor · [Apache 2.0](https://github.com/JahonovAsilbek/Ktor-Monitor/blob/master/LICENSE) · [Report an issue](https://github.com/JahonovAsilbek/Ktor-Monitor/issues) · [Buy me a coffee](https://buymeacoffee.com/jahonov)
